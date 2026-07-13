@@ -1,12 +1,12 @@
 <body>
   <div align="center">
     <h1>Hi there, I'm Talha Ahmad 👋</h1>
-    <h3>AI Engineer |Software Engineer | WordPress & Shopify</h3>
+    <h3>AI Engineer | Software Engineer | WordPress & Shopify</h3>
   </div>
 
 <p align="center">
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://readme-typing-svg.herokuapp.com?lines=Front-End+Developer;HTML+CSS+JavaScript;React+Learning+in+Progress;WordPress+Developer;Shopify+Developer;Building+Clean+UI+Experiences&center=true&width=600&height=50">
+<img src="https://readme-typing-svg.herokuapp.com?lines=AI+Engineer;HTML+CSS+JavaScript;React+Learning+in+Progress;WordPress+Developer;Shopify+Developer;Building+Clean+UI+Experiences&center=true&width=600&height=50">
 </a>
 </p>
 
