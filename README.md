@@ -1,7 +1,7 @@
 <body>
   <div align="center">
     <h1>Hi there, I'm Talha Ahmad 👋</h1>
-    <h3>Front-End Developer | WordPress & Shopify</h3>
+    <h3>AI Engineer |Software Engineer | WordPress & Shopify</h3>
   </div>
 
 <p align="center">
